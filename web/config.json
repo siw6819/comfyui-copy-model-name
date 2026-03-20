@@ -1,0 +1,11 @@
+{
+  "_comment": "List of file extensions that trigger the 'Copy model name' context menu option.",
+  "model_extensions": [
+    ".safetensors",
+    ".gguf",
+    ".pt",
+    ".pth",
+    ".ckpt",
+    ".bin"
+  ]
+}
